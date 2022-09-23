@@ -1,9 +1,9 @@
-# #Contents
+## Contents
 
-## ##Features
+## Features
 * [Searching](https://github.com/ShindouAstrea/itsuki-engine-app/wiki/) 
 
-* [Favorites](https://github.com/ShindouAstrea/itsuki-engine-app/wiki/)*
+* [Favorites](https://github.com/ShindouAstrea/itsuki-engine-app/wiki/)
 
 * [Config](https://github.com/ShindouAstrea/itsuki-engine-app/wiki/)
 
